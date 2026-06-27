@@ -54,12 +54,6 @@ python send.py token 0xTOKEN_ADDRESS recipients.csv
 
 0.5% on every distribution — hardcoded in the Solidity contract. Cannot be removed or bypassed.
 
-## Support
-
-If you find this useful, consider supporting the project:
-
-- 🌿 **Grass** — Earn passive income by sharing unused bandwidth: [Register here](https://app.grass.io/register?referralCode=WeMGAjVJGpVUO5U)
-
 ## Requirements
 
 - Python 3.10+
@@ -69,3 +63,4 @@ If you find this useful, consider supporting the project:
 ## License
 
 MIT
+
